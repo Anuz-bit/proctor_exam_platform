@@ -3,29 +3,26 @@
 ![Made with Node.js](https://img.shields.io/badge/Node.js-Backend-success)
 ![Made with React](https://img.shields.io/badge/React-Frontend-blue)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Deploy](https://img.shields.io/badge/Demo-Vercel-black)
 
-A full-stack **online examination platform** with **proctoring features** designed to help conduct assessments securely.  
-It includes exam creation/management, candidate test flow, and proctoring signals (camera/behavior checks) to reduce malpractice.
-
-> If you’re building a cheating-resistant exam system (college/placement/mock tests), this project is a strong starting point.
+A full-stack **online examination platform** with **proctoring features** designed to conduct assessments securely.  
+It supports exam creation and management, candidate test flow, and proctoring signals (camera/behavior checks) to reduce malpractice.
 
 ---
 
 ## ✨ Features
 
 ### Exam & User Flow
-- User authentication (Admin / Student)
-- Create & manage exams (questions, timing, rules)
-- Candidate test interface (timer, submission, result)
-- Dashboard for monitoring & reporting
+- Authentication with role-based access (Admin / Student)
+- Create and manage exams (questions, timing, rules)
+- Candidate test interface with timer and submission flow
+- Admin dashboard for monitoring and reporting
 
-### Proctoring (typical capabilities)
-- Webcam capture / camera access checks
-- Suspicious activity logging (e.g., tab switch / focus loss)
-- Snapshot/event evidence generation
+### Proctoring Capabilities
+- Webcam access checks and capture support
+- Suspicious activity tracking (e.g., tab switch / focus loss)
+- Evidence logging (snapshots/events)
 - Session integrity signals
-
-> Note: Exact proctoring checks depend on your implementation. Update this list according to your code.
 
 ---
 
@@ -33,7 +30,7 @@ It includes exam creation/management, candidate test flow, and proctoring signal
 
 **Frontend**
 - React (Vite / CRA)
-- Tailwind CSS / Bootstrap *(update based on your project)*
+- Tailwind CSS / Bootstrap
 - Axios / Fetch API
 
 **Backend**
@@ -42,21 +39,19 @@ It includes exam creation/management, candidate test flow, and proctoring signal
 - JWT Authentication
 
 **Other**
-- Socket.io / WebRTC 
-- Media processing / Proctoring library 
+- Socket.io / WebRTC
+- Proctoring/media processing utilities
 
 ---
 
-## 📁 Project Structure (example)
+## 📁 Project Structure
 
 ```txt
 proctor_exam_platform/
   client/        # Frontend (React)
-  server/        # Backend (Express/Node)
+  server/        # Backend (Node/Express)
   README.md
 ````
-
-> Adjust this section if your folder names differ.
 
 ---
 
@@ -97,7 +92,7 @@ npm install
 
 ## 🔐 Environment Variables
 
-Create a `.env` file inside `server/` (or wherever your backend config reads env variables):
+Create a `.env` file inside `server/`:
 
 ```env
 PORT=5000
@@ -106,7 +101,7 @@ JWT_SECRET=your_secret_key
 CLIENT_URL=http://localhost:5173
 ```
 
-> Add/remove variables based on your actual code (mail, cloud storage, socket, etc.).
+> Tip: Never commit `.env` to GitHub. Add it to `.gitignore`.
 
 ---
 
@@ -128,41 +123,44 @@ cd client
 npm run dev
 ```
 
-Now open:
+**Open in browser:**
 
 * Frontend: `http://localhost:5173` (or `3000`)
 * Backend: `http://localhost:5000`
 
 ---
 
-## 🧪 Usage Examples
+## 🧪 Usage
 
 ### Admin
 
-1. Login as Admin
+1. Log in as Admin
 2. Create an exam → add questions → publish
-3. Monitor candidates & proctoring logs
-4. Review report/evidence
+3. Monitor candidates and proctoring logs
+4. Review reports/evidence
 
 ### Student
 
-1. Login/Register
-2. Join exam
+1. Log in / Register
+2. Join the exam
 3. Allow webcam permissions
-4. Attempt test and submit
+4. Attempt the test and submit
 
 ---
 
-## 📸 Screenshots / Demo
+## 📸 Screenshots
+
+> Add screenshots in an `assets/` folder and update the paths below.
 
 ![Dashboard](./assets/dashboard.png)
 ![Exam Screen](./assets/exam-screen.png)
 ![Proctoring Logs](./assets/proctoring-logs.png)
-```
 
-Live demo (optional):
+---
 
-* Demo URL: `proctor-exam-platform.vercel.app`
+## 🌐 Live Demo
+
+* Demo: [https://proctor-exam-platform.vercel.app](https://proctor-exam-platform.vercel.app)
 
 ---
 
@@ -170,14 +168,14 @@ Live demo (optional):
 
 **Camera not working / permission blocked**
 
-* Use HTTPS for deployment (required by most browsers for camera access)
-* Ensure browser permissions allow camera/mic
-* Try Chrome/Edge
+* Use HTTPS in production (browsers require HTTPS for camera access)
+* Check browser permissions for camera/mic
+* Prefer Chrome or Edge
 
 **MongoDB connection error**
 
-* Verify `MONGO_URI` is correct
-* Ensure IP is allowed in MongoDB Atlas network settings
+* Confirm `MONGO_URI` is correct
+* If using MongoDB Atlas, allow your IP in Network Access
 
 ---
 
@@ -185,8 +183,8 @@ Live demo (optional):
 
 Contributions are welcome!
 
-1. Fork the repo
-2. Create a branch:
+1. Fork the repository
+2. Create a feature branch:
 
    ```bash
    git checkout -b feature/my-feature
@@ -196,25 +194,22 @@ Contributions are welcome!
    ```bash
    git commit -m "Add: my feature"
    ```
-4. Push to your fork:
+4. Push your branch:
 
    ```bash
    git push origin feature/my-feature
    ```
-5. Create a Pull Request
-
-Please keep PRs small and include clear descriptions/screenshots when applicable.
+5. Open a Pull Request
 
 ---
 
 ## 🙌 Acknowledgements
 
-* Open source libraries used in the project
-* Contributors & testers
+* Open-source libraries used in this project
+* Contributors and testers
 
 ---
 
-### ⭐ If you find this useful
+### ⭐ Support
 
-Consider starring the repo to support the project.
-
+If you find this project useful, consider starring the repo.
