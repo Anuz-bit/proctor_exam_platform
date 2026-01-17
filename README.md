@@ -155,9 +155,6 @@ Now open:
 
 ## 📸 Screenshots / Demo
 
-Add screenshots here (recommended):
-
-```md
 ![Dashboard](./assets/dashboard.png)
 ![Exam Screen](./assets/exam-screen.png)
 ![Proctoring Logs](./assets/proctoring-logs.png)
@@ -165,7 +162,7 @@ Add screenshots here (recommended):
 
 Live demo (optional):
 
-* Demo URL: `<add-link-here>`
+* Demo URL: `proctor-exam-platform.vercel.app`
 
 ---
 
